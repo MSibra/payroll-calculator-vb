@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "PayrollDemo.Core", "src\PayrollDemo.Core\PayrollDemo.Core.vbproj", "{EF882373-7DD2-46C9-A7A4-4FC4CB885EEE}"
+EndProject
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "PayrollDemo.WinForms", "src\PayrollDemo.WinForms\PayrollDemo.WinForms.vbproj", "{39481E2F-94A9-4E11-904B-8984C6C6CA27}"
+EndProject
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "PayrollDemo.Tests", "tests\PayrollDemo.Tests\PayrollDemo.Tests.vbproj", "{73CBFCEB-D75D-4133-8261-FF56926C8042}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF882373-7DD2-46C9-A7A4-4FC4CB885EEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF882373-7DD2-46C9-A7A4-4FC4CB885EEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF882373-7DD2-46C9-A7A4-4FC4CB885EEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF882373-7DD2-46C9-A7A4-4FC4CB885EEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39481E2F-94A9-4E11-904B-8984C6C6CA27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39481E2F-94A9-4E11-904B-8984C6C6CA27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39481E2F-94A9-4E11-904B-8984C6C6CA27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39481E2F-94A9-4E11-904B-8984C6C6CA27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73CBFCEB-D75D-4133-8261-FF56926C8042}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73CBFCEB-D75D-4133-8261-FF56926C8042}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73CBFCEB-D75D-4133-8261-FF56926C8042}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73CBFCEB-D75D-4133-8261-FF56926C8042}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
